@@ -1,0 +1,38 @@
+[
+  {
+    "doc_id": "d1",
+    "title": "DailyMed - Lisinopril label",
+    "source": "DailyMed",
+    "text": "Lisinopril is used to treat high blood pressure. Common side effects include dizziness, cough, and headache. Serious allergic reactions such as angioedema may occur. Seek immediate care for swelling or difficulty breathing. Avoid pregnancy while using this medication."
+  },
+  {
+    "doc_id": "d2",
+    "title": "Kinney FAQ - Refill Policy",
+    "source": "KinneyFAQ",
+    "text": "Refills are available if refills_left > 0. For controlled substances or when refills_left == 0, pharmacist review or new prescription is required. 90-day supply policies depend on insurer and prescriber. Transfers from other pharmacies are accepted with patient consent."
+  },
+  {
+    "doc_id": "d3",
+    "title": "DailyMed - Metformin label",
+    "source": "DailyMed",
+    "text": "Metformin XR 500 mg: Used for type 2 diabetes. Common side effects include gastrointestinal upset and vitamin B12 deficiency with long-term use. Patients with renal impairment should use caution."
+  },
+  {
+    "doc_id": "d4",
+    "title": "Kinney FAQ - Controlled Substances Policy",
+    "source": "KinneyFAQ",
+    "text": "Controlled substances require strict adherence to state and federal rules. Refills are often not permitted and require a new prescription. Pharmacist review is mandatory for any controlled substance refill requests."
+  },
+  {
+    "doc_id": "d5",
+    "title": "Kinney FAQ - Prior Authorization",
+    "source": "KinneyFAQ",
+    "text": "Some medications require prior authorization from the insurer. If prior authorization is needed, the pharmacist or provider must submit the necessary documentation."
+  },
+  {
+    "doc_id": "d6",
+    "title": "Patient Education - Missed Dose Guidance",
+    "source": "KinneyPatientEd",
+    "text": "If you miss a dose, take it as soon as you remember unless it's almost time for your next dose. Do not double up doses. Contact your pharmacist or provider for specific guidance."
+  }
+]

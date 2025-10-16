@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+streamlit
+requests
+pydantic
+python-dotenv
+langchain
+openai
+chromadb
+sentence-transformers
+pytest
+httpx

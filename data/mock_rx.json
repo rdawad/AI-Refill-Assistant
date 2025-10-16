@@ -1,0 +1,46 @@
+[
+  {
+    "rx_number": "RX1001",
+    "medication": "Metformin XR 500 mg",
+    "patient_id": "PAT-POC-001",
+    "status": "Active",
+    "refills_left": 1,
+    "last_fill_date": "2025-09-01",
+    "prescriber": "Dr. Alice Smith",
+    "controlled_substance": false,
+    "notes": "Refills available starting 2025-10-01"
+  },
+  {
+    "rx_number": "RX1002",
+    "medication": "Lisinopril 10 mg",
+    "patient_id": "PAT-POC-002",
+    "status": "Active",
+    "refills_left": 0,
+    "last_fill_date": "2025-07-15",
+    "prescriber": "Dr. Bob Lee",
+    "controlled_substance": false,
+    "notes": "No refills left. Prior authorization required."
+  },
+  {
+    "rx_number": "RX1003",
+    "medication": "Oxycodone 5 mg",
+    "patient_id": "PAT-POC-003",
+    "status": "Active",
+    "refills_left": 0,
+    "last_fill_date": "2025-08-10",
+    "prescriber": "Dr. Carol",
+    "controlled_substance": true,
+    "notes": "Controlled substance - pharmacist review required."
+  },
+  {
+    "rx_number": "RX2001",
+    "medication": "Lisinopril 20 mg",
+    "patient_id": "PAT-POC-004",
+    "status": "Active",
+    "refills_left": 2,
+    "last_fill_date": "2025-09-20",
+    "prescriber": "Dr. Dee",
+    "controlled_substance": false,
+    "notes": "Standard refills allowed."
+  }
+]
