@@ -1,7 +1,7 @@
 
-# AI Prescription & Refill Assistant - Enhanced POC Repo
+# AI Prescription & Refill Assistant - POC Repo
 
-This enhanced repository includes:
+This repository includes:
 - FastAPI backend with LangChain + Chroma retriever for RAG.
 - Mock Refill API (FastAPI).
 - Streamlit patient chat UI and pharmacist UI for escalations.
